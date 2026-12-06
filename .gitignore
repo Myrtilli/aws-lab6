@@ -1,0 +1,17 @@
+# секрети і стан розгортання не потрапляють у репозиторій
+deploy/.state
+deploy/.secrets
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+.env
+__pycache__/
+# матеріали звіту
+all_screenshots/
+screenshots/
+tools/node_modules/
+*.docx
+*.pdf
+.DS_Store
+*.bundle
